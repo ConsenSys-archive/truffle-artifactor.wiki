@@ -1,0 +1,1 @@
+* [Setting global, contract-level and instance-level defaults]()
