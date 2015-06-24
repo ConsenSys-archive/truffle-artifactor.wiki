@@ -4,7 +4,8 @@ Sometimes you might want to make multiple transactions at once, and wait for the
 coin = MetaCoin.at(contract_address, {gasLimit: 3141592, from: account_one})
 
 coin.sendCoin(account_two, 2).then (tx) ->
-  # Pudding will wait for this tx to be processed before running this code block.
+  # Pudding will wait for this tx to be processed before running 
+  # this code block.
   coin.sendCoin(account_three, 3)
 .then (tx) ->
   # ... and it will wait for this tx...
