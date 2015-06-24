@@ -8,8 +8,8 @@ Pudding.defaults({gasLimit: 3141592})
 # Create two MetaCoin classes, one defaulting to transactions from "Jim" 
 # and the other defaulting to transactions from "Tom". 
 # These are examples of class-level defaults.
-JimsCoin = Pudding.recipe(metaCoinABI, {from: "5b42bd01ff..."})
-TomsCoin = Pudding.recipe(metaCoinABI, {from: "e1fd0d4a52..."})
+JimsCoin = Pudding.whisk(metaCoinABI, {from: "5b42bd01ff..."})
+TomsCoin = Pudding.whisk(metaCoinABI, {from: "e1fd0d4a52..."})
 
 jims = JimsCoin.at(contract_address)
 
