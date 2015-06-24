@@ -1,1 +1,0 @@
-* [Setting global, contract-level and instance-level defaults](/ConsenSys/ether-pudding/wiki/Setting-global,-contract-level-and-instance-level-defaults)
