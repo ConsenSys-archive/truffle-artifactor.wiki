@@ -1,4 +1,4 @@
-Sometimes you might want to make multiple transactions at once, and wait for them all to complete. If you use the default behavior, shown below, you'll notice that your app will wait unnecessarily long as Pudding waits for each transaction to process before the next one continues:
+Sometimes you might want to make multiple transactions at once, and wait for them all to complete. If you use the default behavior however (shown below), you'll notice that your app will wait unnecessarily long as Pudding ensures each transaction is processed before the next one continues:
 
 ```coffeescript
 coin = MetaCoin.at(contract_address, {gasLimit: 3141592, from: account_one})
