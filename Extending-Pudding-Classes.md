@@ -4,10 +4,10 @@ You can extend Pudding classes to add additional functionality to contract class
 // Persona is a contract class that has been created with Pudding.
 Persona.extend({
   addAvatar: function(image) {
-    // This method exists within a Persona contract class, so it already has a reference 
-    // to its own address at this.address. This method can then be used to seamlessly add
-    // this persona’s avatar to IPFS without interacting with functions external to the 
-    // Persona object.
+    // This method exists within a Persona contract class, so it already
+    // has a reference to its own address at this.address. This method 
+    // can then be used to seamlessly add this persona’s avatar to IPFS 
+    // without interacting with functions external to the Persona object.
 
     // ... implementation ...
   }
