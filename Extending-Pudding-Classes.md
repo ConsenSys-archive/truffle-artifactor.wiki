@@ -1,4 +1,4 @@
-You can extend Pudding classes to add additional functionality to contract classes. Simply use the `.extend()` method on a contract class before creating a new instance:
+You can extend Pudding classes to add additional functionality. This is useful if you want to extend the functionality of a class without resorting to external methods:
 
 ```javascript
 // Persona is a contract class that has been created with Pudding.
